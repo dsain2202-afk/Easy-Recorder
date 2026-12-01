@@ -1,4 +1,5 @@
 # Easy Recorder
+[Download APK](https://github.com/dsain2202-afk/Easy-Recorder/releases/download/v1.0/Easy-Recorder.apk) | [APK डाउनलोड करें](https://github.com/dsain2202-afk/Easy-Recorder/releases/download/v1.0/Easy-Recorder.apk)
 
 An Android app to record audio, video or your screen with one tap. By Deepak Sain.
 
