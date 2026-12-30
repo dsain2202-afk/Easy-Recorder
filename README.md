@@ -1,5 +1,5 @@
 # Easy Recorder
-[Download APK / APK डाउनलोड करें](https://cdn.jsdelivr.net/gh/dsain2202-afk/Easy-Recorder@main/Easy-Recorder.apk) · 6.6 MB · Android 8.0+
+[Download APK](https://cdn.jsdelivr.net/gh/dsain2202-afk/Easy-Recorder@main/Easy-Recorder.apk) · 6.6 MB · Android 8.0+
 
 An Android app to record audio, video or your screen with one tap. By Deepak Sain.
 
