@@ -1,5 +1,5 @@
 # Easy Recorder
-[Download APK](https://github.com/dsain2202-afk/Easy-Recorder/releases/download/v1.0/Easy-Recorder.apk) | [APK डाउनलोड करें](https://github.com/dsain2202-afk/Easy-Recorder/releases/download/v1.0/Easy-Recorder.apk)
+[Download APK / APK डाउनलोड करें](https://cdn.jsdelivr.net/gh/dsain2202-afk/Easy-Recorder@main/Easy-Recorder.apk) · 6.6 MB · Android 8.0+
 
 An Android app to record audio, video or your screen with one tap. By Deepak Sain.
 
@@ -18,7 +18,7 @@ An Android app to record audio, video or your screen with one tap. By Deepak Sai
 
 ## Install
 
-1. Download `Easy-Recorder.apk` from the [Releases page](https://github.com/dsain2202-afk/Easy-Recorder/releases/tag/v1.0).
+1. Download the APK with the link at the top of this page. If tapping it does nothing, open the link in Chrome rather than an in-app browser.
 2. Open the file. If Android asks, allow installing apps from this source (unknown sources) for your browser or file manager.
 3. Install, open the app and allow the permissions it asks for.
 
@@ -35,7 +35,7 @@ Easy Recorder एक Android ऐप है। एक टैप में आव�
 **क्या कर सकता है:** माइक या फ़ोन की अंदरूनी आवाज़ रिकॉर्ड करना, कैमरा या स्क्रीन का वीडियो बनाना, रिकॉर्डिंग चलाना, नाम बदलना, शेयर करना और खोजना, तय समय पर रिकॉर्डिंग शुरू करना, विजेट या Quick Settings टाइल से शुरू करना, फ़ोन हिलाकर रोकना या पॉज़ करना, ऐप लॉक, और रिकॉर्डिंग को लिखित text में बदलना (इसके लिए आपकी अपनी Gemini या OpenRouter API key चाहिए)।
 
 **इंस्टॉल कैसे करें:**
-1. Releases पेज से `Easy-Recorder.apk` डाउनलोड करें।
+1. ऊपर दिए लिंक से APK डाउनलोड करें। अगर टैप करने पर कुछ न हो, तो लिंक को Chrome में खोलें, किसी ऐप के अंदर वाले ब्राउज़र में नहीं।
 2. फ़ाइल खोलें। Android पूछे तो अपने browser या file manager के लिए "unknown sources" से install करने की अनुमति दें।
 3. Install करें, ऐप खोलें और माँगी गई अनुमतियाँ दें।
 
